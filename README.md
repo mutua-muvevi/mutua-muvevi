@@ -56,10 +56,21 @@ I also build **custom web platforms, Android and iOS apps, online shops, M-Pesa 
 | **Workflow builder** | Automations drawn as diagrams, with schedules, approvals and a full log of every run | Next.js, React Flow, NestJS, PostgreSQL |
 | **[Job board](https://rose-job.vercel.app)** | Kenyan vacancies, employer accounts and M-Pesa payments | Next.js, TypeScript |
 | **[Reliance Transport](https://reliance-transport.vercel.app)** | A junk-car removal company's website, Washington State | Next.js, TypeScript |
-| **[940 Air Cargo](http://940aircargo.com)** | An air cargo company's website | React |
+| **Business platform** | Stock, orders, customers and payments, with a drag-and-drop website builder and three phone apps | Next.js, Express, MongoDB, Redis, React Native |
 
 Most of my code is in private repositories because it runs real products. I'm happy to walk you through any of it on a call.
 </details>
+
+### Built for these companies
+
+| Company | What I built | Built with |
+|---|---|---|
+| **[Afrex Bridge Connections](https://afrex-website.vercel.app)** | Website with bookings and shipment tracking, staff portal and server | React, Express, MongoDB, Google Cloud |
+| **Rhino John Prime Metals** | Website, quotations, and shipment and storage records | React, Redux, Express, MongoDB |
+| **[Kenix Waste Solutions](https://kenix-waste-management-frontend.vercel.app)** | Website and server for a waste management company | React, Node.js |
+| **Skydive Rhino Kenya** | Website with bookings, a staff portal, payments and customer records | React, Express, MongoDB, Google Cloud |
+| **Henriot** | Investment management website and client portal | React, Express, MongoDB |
+| **[940 Air Cargo](http://940aircargo.com)** | Website for a Nairobi air cargo company | React |
 
 ## Technology
 
