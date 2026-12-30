@@ -36,6 +36,10 @@ I also build **custom web platforms, Android and iOS apps, online shops, M-Pesa 
 <td width="50%" valign="top"><a href="https://www.byzxpo.com"><img src="assets/byzxpo.jpg" alt="Byzxpo home page"></a><br><b><a href="https://www.byzxpo.com">Byzxpo</a></b><br>A directory for finding local businesses, with phone numbers, opening hours and directions, plus apps for owners and admins.<br><sub>Next.js · NestJS · PostgreSQL · React Native</sub></td>
 </tr>
 <tr>
+<td valign="top"><img src="assets/byzleads.jpg" alt="ByzLeads home page"><br><b>ByzLeads</b> · launching soon<br>Finds buyers who need what a business sells, checks both sides and introduces them. Clients pay only for meetings that happen.<br><sub>Next.js · NestJS · PostgreSQL · React Native · MapLibre</sub></td>
+<td valign="top"><img src="assets/kejame-studio.jpg" alt="Kejame Studio concept: an apartment tower at dusk"><br><b>Kejame Studio</b> · launching soon<br>3D pictures and walkthrough films for architects, builders and developers, made with my own design software. Shown: a studio concept.<br><sub>Three.js · Next.js · NestJS · PostgreSQL · Cloudflare R2</sub></td>
+</tr>
+<tr>
 <td valign="top"><a href="https://940-x-saas-project-web.vercel.app"><img src="assets/940x.jpg" alt="940x freight platform"></a><br><b><a href="https://940-x-saas-project-web.vercel.app">940x</a></b><br>A freight platform for Kenya: walk in or book online, then track the cargo by waybill.<br><sub>Next.js · NestJS · Prisma · Redis · Expo · Kotlin</sub></td>
 <td valign="top"><a href="https://zastoq-web.vercel.app"><img src="assets/zastoq.jpg" alt="Zastoq wholesale platform"></a><br><b><a href="https://zastoq-web.vercel.app">Zastoq</a></b><br>Wholesale ordering for shops, with separate apps for shopkeepers, sales agents and delivery riders.<br><sub>Next.js · Express · MongoDB · Google Maps · React Native</sub></td>
 </tr>
@@ -51,7 +55,7 @@ I also build **custom web platforms, Android and iOS apps, online shops, M-Pesa 
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Kejame** (in development) | Draw a house plan in 2D, then walk through it in 3D | Three.js, NestJS, BullMQ, Claude API |
+| **Kejame** (in development) | The design software behind Kejame Studio: draw a house plan in 2D, then walk through it in 3D | Three.js, NestJS, BullMQ, Claude API |
 | **Muziki** | An offline Android music player with an equalizer | Kotlin, React Native, SQLite |
 | **Workflow builder** | Automations drawn as diagrams, with schedules, approvals and a full log of every run | Next.js, React Flow, NestJS, PostgreSQL |
 | **[Job board](https://rose-job.vercel.app)** | Kenyan vacancies, employer accounts and M-Pesa payments | Next.js, TypeScript |
