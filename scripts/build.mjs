@@ -103,25 +103,7 @@ function activity() {
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="14" fill="${C.bg}" stroke="${C.line}"/>${left}<line x1="296" y1="32" x2="296" y2="288" stroke="${C.line}"/>${bars}</svg>`;
 }
 
-// ---------- how an automation runs, with a job moving through it ----------
-function flow() {
-  const W = 900, H = 236;
-  const steps = [["A customer asks", "WhatsApp, website,", "phone or social"], ["Answered", "by your rules or AI,", "day and night"], ["Booked, paid", "M-Pesa or card,", "receipt sent"], ["Followed up", "reminders, reviews,", "repeat offers"], ["You see it all", "one summary on", "your phone"]];
-  const bw = 158, gap = (W - 40 - bw * 5) / 4;
-  const boxes = steps.map(([t, a, b], i) => {
-    const x = 20 + i * (bw + gap);
-    return `<g><rect x="${x}" y="62" width="${bw}" height="112" rx="10" fill="${C.panel}" stroke="${C.blue}" stroke-width="1.5"><animate attributeName="stroke" dur="7.5s" repeatCount="indefinite" keyTimes="0;${(i * 0.2 + 0.001).toFixed(3)};${(i * 0.2 + 0.03).toFixed(3)};${(i * 0.2 + 0.17).toFixed(3)};${(i * 0.2 + 0.199).toFixed(3)};1" values="${C.blue};${C.blue};${C.sky};${C.sky};${C.blue};${C.blue}"/></rect>
-<text x="${x + bw / 2}" y="98" text-anchor="middle" ${SANS} font-size="18" font-weight="700" fill="${C.text}">${t}</text><text x="${x + bw / 2}" y="127" text-anchor="middle" ${SANS} font-size="15.5" fill="${C.soft}">${a}</text><text x="${x + bw / 2}" y="149" text-anchor="middle" ${SANS} font-size="15.5" fill="${C.soft}">${b}</text></g>`;
-  }).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${steps.map((s) => s.join(" ")).join("; then ")}">
-<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="14" fill="${C.bg}" stroke="${C.line}"/>
-<line x1="20" y1="118" x2="880" y2="118" stroke="${C.blue}" stroke-width="2"/>${boxes}
-<path d="M801 174 V206 H99 V180" fill="none" stroke="${C.line}" stroke-width="2" stroke-dasharray="5 5"/><path d="M93 185 L99 175 L105 185" fill="none" stroke="${C.soft}" stroke-width="2"/>
-<text x="450" y="40" text-anchor="middle" ${SANS} font-size="17" fill="${C.soft}">One enquiry, handled from first message to repeat customer</text>
-<circle r="6" cy="62" cx="99" fill="${C.sky}"><animate attributeName="cx" dur="7.5s" repeatCount="indefinite" values="20;880"/></circle></svg>`;
-}
-
-const svgs = { "flow.svg": flow(), "header.svg": header(), "activity.svg": activity() };
+const svgs = { "header.svg": header(), "activity.svg": activity() };
 
 // ---------- contact buttons ----------
 const button = (label, fill) => {
