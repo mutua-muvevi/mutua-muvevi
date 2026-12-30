@@ -123,7 +123,7 @@ One message on your phone every evening, with the whole day in it.
 </tr>
 <tr>
 <td valign="top"><a href="https://html-shooter.vercel.app"><img src="assets/work-jungle.webp" alt="Jungle Infinity gameplay"></a><br><b><a href="https://html-shooter.vercel.app">Jungle Infinity</a></b> · play it in your browser<br>A top-down survival shooter. The bigger Godot version, with a story, building and bosses, is in development.<br><sub>Godot · GDScript · JavaScript · Python</sub></td>
-<td valign="top"><a href="https://commitverse.vercel.app"><img src="assets/work-commitverse.webp" alt="My GitHub history drawn as a 3D city"></a><br><b><a href="https://commitverse.vercel.app">CommitVerse</a></b> · <a href="https://commitverse.vercel.app">see your own GitHub as a city</a><br>Type a GitHub username and it becomes a 3D city. This one is mine: every building is a repository. <a href="https://github.com/mutua-muvevi/CommitVerse">Open source</a>.<br><sub>Three.js · React · Next.js · Drizzle</sub></td>
+<td valign="top"><a href="https://commitverse.vercel.app/mutua-muvevi"><img src="assets/work-commitverse.webp" alt="My GitHub history drawn as a 3D city"></a><br><b><a href="https://commitverse.vercel.app">CommitVerse</a></b> · <a href="https://commitverse.vercel.app">see your own GitHub as a city</a><br>Type a GitHub username and it becomes a 3D city. This one is mine: every building is a repository. <a href="https://github.com/mutua-muvevi/CommitVerse">Open source</a>.<br><sub>Three.js · React · Next.js · Drizzle</sub></td>
 </tr>
 </table>
 
