@@ -10,7 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      # The latest version, not the one from when the run was queued: queues can be hours long.
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - run: node scripts/build.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
